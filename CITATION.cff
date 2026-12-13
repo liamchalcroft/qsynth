@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the MICCAI 2025 paper listed under preferred-citation."
+type: software
+title: "qSynth and qATLAS: physics-constrained synthetic data for stroke lesion segmentation"
+abstract: "Code for qATLAS (qMRI estimation from MPRAGE) and qSynth (qMRI synthesis from tissue labels) for domain-agnostic stroke lesion segmentation."
+authors:
+  - family-names: Chalcroft
+    given-names: Liam
+    orcid: "https://orcid.org/0000-0003-3363-6454"
+    affiliation: "University College London"
+repository-code: "https://github.com/liamchalcroft/qsynth"
+license: MIT
+keywords:
+  - stroke
+  - lesion segmentation
+  - synthetic data
+  - quantitative MRI
+  - MRI physics
+preferred-citation:
+  type: conference-paper
+  title: "Domain-Agnostic Stroke Lesion Segmentation Using Physics-Constrained Synthetic Data"
+  authors:
+    - family-names: Chalcroft
+      given-names: Liam
+      orcid: "https://orcid.org/0000-0003-3363-6454"
+      affiliation: "University College London"
+    - family-names: Crinion
+      given-names: Jenny
+      orcid: "https://orcid.org/0000-0001-8080-6562"
+      affiliation: "University College London"
+    - family-names: Price
+      given-names: Cathy J.
+      orcid: "https://orcid.org/0000-0001-7448-4835"
+      affiliation: "University College London"
+    - family-names: Ashburner
+      given-names: John
+      orcid: "https://orcid.org/0000-0001-7605-2518"
+      affiliation: "University College London"
+  collection-title: "Medical Image Computing and Computer Assisted Intervention – MICCAI 2025"
+  collection-type: proceedings
+  conference:
+    name: "MICCAI 2025"
+  notes: "Lecture Notes in Computer Science, vol. 15963"
+  volume: 15963
+  start: 163
+  end: 173
+  year: 2026
+  publisher:
+    name: Springer
+    city: Cham
+  doi: "10.1007/978-3-032-04965-0_16"
+  url: "https://doi.org/10.1007/978-3-032-04965-0_16"
